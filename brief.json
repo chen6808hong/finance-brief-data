@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03 10:47(云端快照)",
+  "updated": "2026-12-03 21:40(云端快照)",
   "weekday": "星期四",
   "marketGroups": [
     {
@@ -20,9 +20,9 @@
         },
         {
           "n": "创业板指",
-          "v": "248430.00",
-          "c": "+62.00%",
-          "d": 1
+          "v": "246451.00",
+          "c": "+-80.00%",
+          "d": -1
         },
         {
           "n": "科创50",
@@ -78,38 +78,38 @@
       "items": [
         {
           "n": "道琼斯",
-          "v": "51257.32",
-          "c": "+2.48%",
+          "v": "51156.87",
+          "c": "+1.94%",
           "d": 1
         },
         {
           "n": "纳斯达克",
-          "v": "24689.01",
-          "c": "+4.03%",
+          "v": "24773.02",
+          "c": "+5.03%",
           "d": 1
         },
         {
           "n": "纳指100",
-          "v": "27367.56",
-          "c": "+4.40%",
+          "v": "27610.99",
+          "c": "+6.00%",
           "d": 1
         },
         {
           "n": "标普500",
-          "v": "7401.26",
-          "c": "+2.78%",
+          "v": "7405.98",
+          "c": "+3.11%",
           "d": 1
         },
         {
           "n": "费城半导体",
-          "v": "9626.80",
-          "c": "+8.99%",
+          "v": "10002.29",
+          "c": "+13.99%",
           "d": 1
         },
         {
           "n": "VIX",
-          "v": "19.91",
-          "c": "+-16.38%",
+          "v": "18.46",
+          "c": "+-22.47%",
           "d": -1
         }
       ]
@@ -120,7 +120,7 @@
         {
           "n": "5年美债收益率",
           "v": "4.92",
-          "c": "+-5.56%",
+          "c": "+-5.64%",
           "d": -1
         },
         {
@@ -131,8 +131,8 @@
         },
         {
           "n": "美元指数",
-          "v": "104.87",
-          "c": "+0.46%",
+          "v": "105.04",
+          "c": "+0.62%",
           "d": 1
         }
       ]
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "91.09",
-          "c": "+-4.78%",
+          "v": "90.08",
+          "c": "+-5.83%",
           "d": -1
         },
         {
           "n": "现货黄金",
-          "v": "3749.50",
-          "c": "+2.28%",
+          "v": "3764.70",
+          "c": "+2.70%",
           "d": 1
         }
       ]
@@ -204,15 +204,15 @@
   "focus": [
     {
       "t": "A股主要宽基收盘表现（自动快照）",
-      "d": "上证366402.00(+-10.00%)、深成1103520.00(+-25.00%)、创业板—(—)，数据来自公开市场接口。"
+      "d": "上证366402.00(+-10.00%)、深成1103520.00(+-25.00%)、创业板246451.00(+-80.00%)，数据来自公开市场接口。"
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
-      "d": "纳指24689.01(+4.03%)、费城半导体9626.80(+8.99%)，数据来自 Yahoo Finance。"
+      "d": "纳指24773.02(+5.03%)、费城半导体10002.29(+13.99%)，数据来自 Yahoo Finance。"
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3749.50(+2.28%)、WTI原油85.58(+3.86%)。"
+      "d": "现货黄金3764.70(+2.70%)、WTI原油84.28(+2.28%)。"
     }
   ],
   "items": [
@@ -220,8 +220,8 @@
       "id": 1,
       "imp": 2,
       "c": "intl",
-      "t": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "d": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "t": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "d": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "g": 0,
       "lv": "全球级",
       "s": [
@@ -233,11 +233,12 @@
       "id": 2,
       "imp": 2,
       "c": "intl",
-      "t": "Gen Z is more likely to bet on sports than invest, poll finds",
-      "d": "Gen Z is more likely to bet on sports than invest, poll finds",
+      "t": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "d": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
       "g": 0,
       "lv": "全球级",
       "s": [
+        "美股",
         "全球"
       ],
       "src": "CNBC"
@@ -245,13 +246,13 @@
     {
       "id": 3,
       "imp": 2,
-      "c": "intl",
-      "t": "China restricts exports of humanoid robots — and underlying tech",
-      "d": "China restricts exports of humanoid robots — and underlying tech",
+      "c": "commodity",
+      "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "d": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "g": 0,
       "lv": "全球级",
       "s": [
-        "全球"
+        "商品"
       ],
       "src": "CNBC"
     },
@@ -259,8 +260,8 @@
       "id": 4,
       "imp": 2,
       "c": "intl",
-      "t": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "d": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "t": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "d": "Major crypto political donors lend Trump Media $450 million to help repay debt",
       "g": 0,
       "lv": "全球级",
       "s": [
@@ -272,12 +273,11 @@
       "id": 5,
       "imp": 2,
       "c": "intl",
-      "t": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "d": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+      "t": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "d": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
       "g": 0,
       "lv": "全球级",
       "s": [
-        "美股",
         "全球"
       ],
       "src": "CNBC"
@@ -286,12 +286,11 @@
       "id": 6,
       "imp": 2,
       "c": "intl",
-      "t": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-      "d": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+      "t": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "d": "Warren Buffett, the billionaire sage of investing, dies at age 96",
       "g": 0,
       "lv": "全球级",
       "s": [
-        "美股",
         "全球"
       ],
       "src": "CNBC"
@@ -313,7 +312,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3749.50(+2.28%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3764.70(+2.70%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
@@ -324,7 +323,7 @@
       "t": "半导体与算力链（数据驱动）",
       "lv": "主线",
       "lvc": "lv-a",
-      "d": "费城半导体9626.80(+8.99%)，全球 AI 算力高景气延续，关注设备与存储链。",
+      "d": "费城半导体10002.29(+13.99%)，全球 AI 算力高景气延续，关注设备与存储链。",
       "tags": [
         "半导体",
         "算力"
