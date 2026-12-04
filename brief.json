@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03 21:40(云端快照)",
-  "weekday": "星期四",
+  "date": "2026-12-04",
+  "updated": "2026-12-04 11:09(云端快照)",
+  "weekday": "星期五",
   "marketGroups": [
     {
       "name": "A股",
       "items": [
         {
           "n": "上证指数",
-          "v": "366402.00",
-          "c": "+-10.00%",
+          "v": "361869.00",
+          "c": "+-124.00%",
           "d": -1
         },
         {
           "n": "深证成指",
-          "v": "1103520.00",
-          "c": "+-25.00%",
+          "v": "1070106.00",
+          "c": "+-303.00%",
           "d": -1
         },
         {
           "n": "创业板指",
-          "v": "246451.00",
-          "c": "+-80.00%",
+          "v": "235409.00",
+          "c": "+-448.00%",
           "d": -1
         },
         {
           "n": "科创50",
-          "v": "138320.00",
-          "c": "+-104.00%",
+          "v": "136108.00",
+          "c": "+-160.00%",
           "d": -1
         },
         {
           "n": "国证算力",
-          "v": "871276.00",
-          "c": "+-129.00%",
+          "v": "831830.00",
+          "c": "+-453.00%",
           "d": -1
         },
         {
           "n": "国证芯片",
-          "v": "1353184.00",
-          "c": "+-164.00%",
+          "v": "1327166.00",
+          "c": "+-192.00%",
           "d": -1
         },
         {
           "n": "沪深300",
-          "v": "405993.00",
-          "c": "+-40.00%",
+          "v": "400579.00",
+          "c": "+-133.00%",
           "d": -1
         }
       ]
@@ -55,8 +55,8 @@
       "items": [
         {
           "n": "恒生指数",
-          "v": "2253662.00",
-          "c": "+-56.00%",
+          "v": "2227252.00",
+          "c": "+-117.00%",
           "d": -1
         },
         {
@@ -108,8 +108,8 @@
         },
         {
           "n": "VIX",
-          "v": "18.46",
-          "c": "+-22.47%",
+          "v": "20.54",
+          "c": "+-6.47%",
           "d": -1
         }
       ]
@@ -131,8 +131,8 @@
         },
         {
           "n": "美元指数",
-          "v": "105.04",
-          "c": "+0.62%",
+          "v": "105.27",
+          "c": "+0.84%",
           "d": 1
         }
       ]
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "90.08",
-          "c": "+-5.83%",
+          "v": "90.84",
+          "c": "+-5.04%",
           "d": -1
         },
         {
           "n": "现货黄金",
-          "v": "3764.70",
-          "c": "+2.70%",
+          "v": "3669.30",
+          "c": "+0.10%",
           "d": 1
         }
       ]
@@ -204,7 +204,7 @@
   "focus": [
     {
       "t": "A股主要宽基收盘表现（自动快照）",
-      "d": "上证366402.00(+-10.00%)、深成1103520.00(+-25.00%)、创业板246451.00(+-80.00%)，数据来自公开市场接口。"
+      "d": "上证361869.00(+-124.00%)、深成1070106.00(+-303.00%)、创业板235409.00(+-448.00%)，数据来自公开市场接口。"
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
@@ -212,7 +212,7 @@
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3764.70(+2.70%)、WTI原油84.28(+2.28%)。"
+      "d": "现货黄金3669.30(+0.10%)、WTI原油82.58(+0.22%)。"
     }
   ],
   "items": [
@@ -220,8 +220,22 @@
       "id": 1,
       "imp": 2,
       "c": "intl",
-      "t": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "d": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "d": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "美股",
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
+      "imp": 2,
+      "c": "intl",
+      "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "d": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "g": 0,
       "lv": "全球级",
       "s": [
@@ -230,7 +244,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 3,
       "imp": 2,
       "c": "intl",
       "t": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
@@ -244,7 +258,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 4,
       "imp": 2,
       "c": "commodity",
       "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -257,7 +271,7 @@
       "src": "CNBC"
     },
     {
-      "id": 4,
+      "id": 5,
       "imp": 2,
       "c": "intl",
       "t": "Major crypto political donors lend Trump Media $450 million to help repay debt",
@@ -270,24 +284,11 @@
       "src": "CNBC"
     },
     {
-      "id": 5,
+      "id": 6,
       "imp": 2,
       "c": "intl",
       "t": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
       "d": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "intl",
-      "t": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "d": "Warren Buffett, the billionaire sage of investing, dies at age 96",
       "g": 0,
       "lv": "全球级",
       "s": [
@@ -312,7 +313,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3764.70(+2.70%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3669.30(+0.10%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
