@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05 03:43(云端快照)",
+  "updated": "2026-12-05 17:35(云端快照)",
   "weekday": "星期六",
   "marketGroups": [
     {
@@ -131,8 +131,8 @@
         },
         {
           "n": "美元指数",
-          "v": "104.90",
-          "c": "+0.49%",
+          "v": "104.94",
+          "c": "+0.53%",
           "d": 1
         }
       ]
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "91.44",
-          "c": "+-4.41%",
+          "v": "91.63",
+          "c": "+-4.21%",
           "d": -1
         },
         {
           "n": "现货黄金",
-          "v": "3820.10",
-          "c": "+4.21%",
+          "v": "3783.30",
+          "c": "+3.21%",
           "d": 1
         }
       ]
@@ -212,12 +212,25 @@
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3820.10(+4.21%)、WTI原油83.07(+0.81%)。"
+      "d": "现货黄金3783.30(+3.21%)、WTI原油83.15(+0.91%)。"
     }
   ],
   "items": [
     {
       "id": 1,
+      "imp": 2,
+      "c": "intl",
+      "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "d": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
       "imp": 2,
       "c": "intl",
       "t": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -230,7 +243,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 3,
       "imp": 2,
       "c": "intl",
       "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
@@ -244,7 +257,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 4,
       "imp": 2,
       "c": "intl",
       "t": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
@@ -257,7 +270,7 @@
       "src": "CNBC"
     },
     {
-      "id": 4,
+      "id": 5,
       "imp": 2,
       "c": "intl",
       "t": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
@@ -271,7 +284,7 @@
       "src": "CNBC"
     },
     {
-      "id": 5,
+      "id": 6,
       "imp": 2,
       "c": "commodity",
       "t": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -280,19 +293,6 @@
       "lv": "全球级",
       "s": [
         "商品"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "intl",
-      "t": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "d": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
       ],
       "src": "CNBC"
     }
@@ -313,7 +313,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3820.10(+4.21%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3783.30(+3.21%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
