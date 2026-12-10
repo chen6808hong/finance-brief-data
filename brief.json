@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "updated": "2026-12-09 23:45(云端快照)",
-  "weekday": "星期三",
+  "date": "2026-12-10",
+  "updated": "2026-12-10 10:35(云端快照)",
+  "weekday": "星期四",
   "marketGroups": [
     {
       "name": "A股",
@@ -108,9 +108,9 @@
         },
         {
           "n": "VIX",
-          "v": "20.73",
-          "c": "+12.30%",
-          "d": 1
+          "v": "21.45",
+          "c": "+-1.02%",
+          "d": -1
         }
       ]
     },
@@ -131,9 +131,9 @@
         },
         {
           "n": "美元指数",
-          "v": "104.58",
-          "c": "+-0.30%",
-          "d": -1
+          "v": "104.76",
+          "c": "+0.12%",
+          "d": 1
         }
       ]
     },
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "88.19",
-          "c": "+-3.75%",
-          "d": -1
+          "v": "90.41",
+          "c": "+0.58%",
+          "d": 1
         },
         {
           "n": "现货黄金",
-          "v": "3858.40",
-          "c": "+1.99%",
+          "v": "3796.50",
+          "c": "+0.31%",
           "d": 1
         }
       ]
@@ -204,7 +204,7 @@
   "focus": [
     {
       "t": "A股主要宽基收盘表现（自动快照）",
-      "d": "上证363507.00(+-12.00%)、深成1066745.00(+-94.00%)、创业板230429.00(+-135.00%)，数据来自公开市场接口。"
+      "d": "上证—(—)、深成—(—)、创业板—(—)，数据来自公开市场接口。"
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
@@ -212,12 +212,25 @@
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3858.40(+1.99%)、WTI原油82.29(+-1.03%)。"
+      "d": "现货黄金3796.50(+0.31%)、WTI原油82.59(+1.23%)。"
     }
   ],
   "items": [
     {
       "id": 1,
+      "imp": 2,
+      "c": "intl",
+      "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "d": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
       "imp": 2,
       "c": "macro",
       "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -231,7 +244,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 3,
       "imp": 2,
       "c": "macro",
       "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -245,7 +258,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 4,
       "imp": 2,
       "c": "intl",
       "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
@@ -258,7 +271,7 @@
       "src": "CNBC"
     },
     {
-      "id": 4,
+      "id": 5,
       "imp": 2,
       "c": "intl",
       "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -271,7 +284,7 @@
       "src": "CNBC"
     },
     {
-      "id": 5,
+      "id": 6,
       "imp": 2,
       "c": "intl",
       "t": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
@@ -281,20 +294,6 @@
       "s": [
         "美股",
         "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "macro",
-      "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "d": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "宏观",
-        "利率"
       ],
       "src": "CNBC"
     }
@@ -315,7 +314,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3858.40(+1.99%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3796.50(+0.31%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
