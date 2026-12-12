@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026-12-11 11:39(云端快照)",
-  "weekday": "星期五",
+  "date": "2026-12-12",
+  "updated": "2026-12-12 01:58(云端快照)",
+  "weekday": "星期六",
   "marketGroups": [
     {
       "name": "A股",
@@ -78,39 +78,39 @@
       "items": [
         {
           "n": "道琼斯",
-          "v": "49148.59",
-          "c": "+-3.93%",
+          "v": "48993.88",
+          "c": "+-3.48%",
           "d": -1
         },
         {
           "n": "纳斯达克",
-          "v": "23334.34",
-          "c": "+-5.81%",
+          "v": "23587.96",
+          "c": "+-2.48%",
           "d": -1
         },
         {
           "n": "纳指100",
-          "v": "25980.12",
-          "c": "+-5.91%",
+          "v": "26312.85",
+          "c": "+-2.17%",
           "d": -1
         },
         {
           "n": "标普500",
-          "v": "7046.57",
-          "c": "+-4.85%",
+          "v": "7066.17",
+          "c": "+-3.16%",
           "d": -1
         },
         {
           "n": "费城半导体",
-          "v": "8794.94",
-          "c": "+-12.07%",
+          "v": "9167.84",
+          "c": "+-2.08%",
           "d": -1
         },
         {
           "n": "VIX",
-          "v": "25.65",
-          "c": "+10.28%",
-          "d": 1
+          "v": "23.25",
+          "c": "+-0.04%",
+          "d": -1
         }
       ]
     },
@@ -119,20 +119,20 @@
       "items": [
         {
           "n": "5年美债收益率",
-          "v": "4.78",
-          "c": "+1.73%",
+          "v": "4.73",
+          "c": "+2.13%",
           "d": 1
         },
         {
           "n": "10年美债收益率",
-          "v": "4.93",
-          "c": "+1.85%",
+          "v": "4.88",
+          "c": "+2.42%",
           "d": 1
         },
         {
           "n": "美元指数",
-          "v": "105.14",
-          "c": "+0.48%",
+          "v": "105.49",
+          "c": "+0.82%",
           "d": 1
         }
       ]
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "83.75",
-          "c": "+-6.83%",
+          "v": "82.74",
+          "c": "+-7.95%",
           "d": -1
         },
         {
           "n": "现货黄金",
-          "v": "3752.20",
-          "c": "+-0.86%",
+          "v": "3753.40",
+          "c": "+-0.83%",
           "d": -1
         }
       ]
@@ -208,16 +208,30 @@
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
-      "d": "纳指23334.34(+-5.81%)、费城半导体8794.94(+-12.07%)，数据来自 Yahoo Finance。"
+      "d": "纳指23587.96(+-2.48%)、费城半导体9167.84(+-2.08%)，数据来自 Yahoo Finance。"
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3752.20(+-0.86%)、WTI原油77.64(+-4.84%)。"
+      "d": "现货黄金3753.40(+-0.83%)、WTI原油76.95(+-5.69%)。"
     }
   ],
   "items": [
     {
       "id": 1,
+      "imp": 2,
+      "c": "macro",
+      "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "d": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
       "imp": 2,
       "c": "intl",
       "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
@@ -231,7 +245,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 3,
       "imp": 2,
       "c": "intl",
       "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -244,7 +258,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 4,
       "imp": 2,
       "c": "macro",
       "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -258,7 +272,7 @@
       "src": "CNBC"
     },
     {
-      "id": 4,
+      "id": 5,
       "imp": 2,
       "c": "macro",
       "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -272,24 +286,11 @@
       "src": "CNBC"
     },
     {
-      "id": 5,
+      "id": 6,
       "imp": 2,
       "c": "intl",
       "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "d": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "intl",
-      "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "d": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
       "g": 0,
       "lv": "全球级",
       "s": [
@@ -314,7 +315,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3752.20(+-0.86%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3753.40(+-0.83%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
@@ -325,7 +326,7 @@
       "t": "半导体与算力链（数据驱动）",
       "lv": "主线",
       "lvc": "lv-a",
-      "d": "费城半导体8794.94(+-12.07%)，全球 AI 算力高景气延续，关注设备与存储链。",
+      "d": "费城半导体9167.84(+-2.08%)，全球 AI 算力高景气延续，关注设备与存储链。",
       "tags": [
         "半导体",
         "算力"
