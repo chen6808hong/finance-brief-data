@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "updated": "2026-12-12 11:54(云端快照)",
-  "weekday": "星期六",
+  "date": "2026-12-13",
+  "updated": "2026-12-13 00:42(云端快照)",
+  "weekday": "星期日",
   "marketGroups": [
     {
       "name": "A股",
@@ -219,6 +219,34 @@
     {
       "id": 1,
       "imp": 2,
+      "c": "intl",
+      "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "d": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "美股",
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
+      "imp": 2,
+      "c": "intl",
+      "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "d": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "美股",
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 3,
+      "imp": 2,
       "c": "macro",
       "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "d": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
@@ -231,7 +259,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 4,
       "imp": 2,
       "c": "intl",
       "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
@@ -245,7 +273,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 5,
       "imp": 2,
       "c": "intl",
       "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -258,7 +286,7 @@
       "src": "CNBC"
     },
     {
-      "id": 4,
+      "id": 6,
       "imp": 2,
       "c": "macro",
       "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -268,33 +296,6 @@
       "s": [
         "宏观",
         "利率"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 5,
-      "imp": 2,
-      "c": "macro",
-      "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "d": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "宏观",
-        "利率"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "intl",
-      "t": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "d": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
       ],
       "src": "CNBC"
     }
