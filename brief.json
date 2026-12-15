@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-14",
-  "updated": "2026-12-14 10:05(云端快照)",
-  "weekday": "星期一",
+  "date": "2026-12-15",
+  "updated": "2026-12-15 05:49(云端快照)",
+  "weekday": "星期二",
   "marketGroups": [
     {
       "name": "A股",
       "items": [
         {
           "n": "上证指数",
-          "v": "363259.00",
-          "c": "+10.00%",
-          "d": 1
+          "v": "363253.00",
+          "c": "+0.00%",
+          "d": 0
         },
         {
           "n": "深证成指",
-          "v": "1074888.00",
-          "c": "+60.00%",
+          "v": "1076022.00",
+          "c": "+11.00%",
           "d": 1
         },
         {
           "n": "创业板指",
-          "v": "232264.00",
-          "c": "+25.00%",
-          "d": 1
+          "v": "232260.00",
+          "c": "+0.00%",
+          "d": 0
         },
         {
           "n": "科创50",
-          "v": "133312.00",
-          "c": "+-110.00%",
-          "d": -1
+          "v": "134331.00",
+          "c": "+76.00%",
+          "d": 1
         },
         {
           "n": "国证算力",
-          "v": "797146.00",
-          "c": "+-42.00%",
-          "d": -1
+          "v": "799399.00",
+          "c": "+28.00%",
+          "d": 1
         },
         {
           "n": "国证芯片",
-          "v": "1272295.00",
-          "c": "+-137.00%",
-          "d": -1
+          "v": "1288387.00",
+          "c": "+126.00%",
+          "d": 1
         },
         {
           "n": "沪深300",
-          "v": "399825.00",
-          "c": "+21.00%",
-          "d": 1
+          "v": "399150.00",
+          "c": "+-17.00%",
+          "d": -1
         }
       ]
     },
@@ -55,9 +55,9 @@
       "items": [
         {
           "n": "恒生指数",
-          "v": "2233237.00",
-          "c": "+47.00%",
-          "d": 1
+          "v": "2210644.00",
+          "c": "+-101.00%",
+          "d": -1
         },
         {
           "n": "恒生科技",
@@ -78,38 +78,38 @@
       "items": [
         {
           "n": "道琼斯",
-          "v": "48993.88",
-          "c": "+-3.48%",
+          "v": "48499.55",
+          "c": "+-3.81%",
           "d": -1
         },
         {
           "n": "纳斯达克",
-          "v": "23587.96",
-          "c": "+-2.48%",
-          "d": -1
-        },
-        {
-          "n": "纳指100",
-          "v": "26312.85",
+          "v": "23308.75",
           "c": "+-2.17%",
           "d": -1
         },
         {
+          "n": "纳指100",
+          "v": "25951.63",
+          "c": "+-1.90%",
+          "d": -1
+        },
+        {
           "n": "标普500",
-          "v": "7066.17",
-          "c": "+-3.16%",
+          "v": "6984.58",
+          "c": "+-3.29%",
           "d": -1
         },
         {
           "n": "费城半导体",
-          "v": "9167.84",
-          "c": "+-2.08%",
+          "v": "8886.08",
+          "c": "+-1.18%",
           "d": -1
         },
         {
           "n": "VIX",
-          "v": "22.81",
-          "c": "+4.49%",
+          "v": "24.61",
+          "c": "+12.73%",
           "d": 1
         }
       ]
@@ -119,20 +119,20 @@
       "items": [
         {
           "n": "5年美债收益率",
-          "v": "4.73",
-          "c": "+2.13%",
+          "v": "4.71",
+          "c": "+2.95%",
           "d": 1
         },
         {
           "n": "10年美债收益率",
-          "v": "4.88",
-          "c": "+2.42%",
+          "v": "4.86",
+          "c": "+2.90%",
           "d": 1
         },
         {
           "n": "美元指数",
-          "v": "105.70",
-          "c": "+1.01%",
+          "v": "105.99",
+          "c": "+0.30%",
           "d": 1
         }
       ]
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "84.20",
-          "c": "+-6.13%",
+          "v": "85.05",
+          "c": "+-5.69%",
           "d": -1
         },
         {
           "n": "现货黄金",
-          "v": "3711.10",
-          "c": "+-2.39%",
+          "v": "3717.70",
+          "c": "+-0.75%",
           "d": -1
         }
       ]
@@ -204,20 +204,74 @@
   "focus": [
     {
       "t": "A股主要宽基收盘表现（自动快照）",
-      "d": "上证363259.00(+10.00%)、深成1074888.00(+60.00%)、创业板232264.00(+25.00%)，数据来自公开市场接口。"
+      "d": "上证363253.00(+0.00%)、深成1076022.00(+11.00%)、创业板232260.00(+0.00%)，数据来自公开市场接口。"
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
-      "d": "纳指23587.96(+-2.48%)、费城半导体9167.84(+-2.08%)，数据来自 Yahoo Finance。"
+      "d": "纳指23308.75(+-2.17%)、费城半导体8886.08(+-1.18%)，数据来自 Yahoo Finance。"
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3711.10(+-2.39%)、WTI原油78.25(+-4.58%)。"
+      "d": "现货黄金3717.70(+-0.75%)、WTI原油77.86(+-4.94%)。"
     }
   ],
   "items": [
     {
       "id": 1,
+      "imp": 2,
+      "c": "intl",
+      "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "d": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
+      "imp": 2,
+      "c": "macro",
+      "t": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "d": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 3,
+      "imp": 2,
+      "c": "intl",
+      "t": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "d": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 4,
+      "imp": 2,
+      "c": "macro",
+      "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "d": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 5,
       "imp": 2,
       "c": "intl",
       "t": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
@@ -231,7 +285,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 6,
       "imp": 2,
       "c": "intl",
       "t": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -241,61 +295,6 @@
       "s": [
         "美股",
         "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 3,
-      "imp": 2,
-      "c": "macro",
-      "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "d": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "宏观",
-        "利率"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 4,
-      "imp": 2,
-      "c": "intl",
-      "t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "d": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "美股",
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 5,
-      "imp": 2,
-      "c": "intl",
-      "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "d": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "macro",
-      "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "d": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "宏观",
-        "利率"
       ],
       "src": "CNBC"
     }
@@ -316,7 +315,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3711.10(+-2.39%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3717.70(+-0.75%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
@@ -327,7 +326,7 @@
       "t": "半导体与算力链（数据驱动）",
       "lv": "主线",
       "lvc": "lv-a",
-      "d": "费城半导体9167.84(+-2.08%)，全球 AI 算力高景气延续，关注设备与存储链。",
+      "d": "费城半导体8886.08(+-1.18%)，全球 AI 算力高景气延续，关注设备与存储链。",
       "tags": [
         "半导体",
         "算力"
