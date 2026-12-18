@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18 01:37(云端快照)",
+  "updated": "2026-12-18 15:28(云端快照)",
   "weekday": "星期五",
   "marketGroups": [
     {
@@ -8,45 +8,45 @@
       "items": [
         {
           "n": "上证指数",
-          "v": "363165.00",
-          "c": "+43.00%",
+          "v": "361974.00",
+          "c": "+10.00%",
           "d": 1
         },
         {
           "n": "深证成指",
-          "v": "1088967.00",
-          "c": "+71.00%",
-          "d": 1
+          "v": "1072255.00",
+          "c": "+-84.00%",
+          "d": -1
         },
         {
           "n": "创业板指",
-          "v": "238631.00",
-          "c": "+84.00%",
-          "d": 1
+          "v": "233839.00",
+          "c": "+-119.00%",
+          "d": -1
         },
         {
           "n": "科创50",
-          "v": "135377.00",
-          "c": "+102.00%",
+          "v": "134390.00",
+          "c": "+28.00%",
           "d": 1
         },
         {
           "n": "国证算力",
-          "v": "828893.00",
-          "c": "+75.00%",
-          "d": 1
+          "v": "811443.00",
+          "c": "+-137.00%",
+          "d": -1
         },
         {
           "n": "国证芯片",
-          "v": "1309672.00",
-          "c": "+127.00%",
+          "v": "1295314.00",
+          "c": "+16.00%",
           "d": 1
         },
         {
           "n": "沪深300",
-          "v": "400889.00",
-          "c": "+41.00%",
-          "d": 1
+          "v": "399070.00",
+          "c": "+-5.00%",
+          "d": -1
         }
       ]
     },
@@ -55,8 +55,8 @@
       "items": [
         {
           "n": "恒生指数",
-          "v": "2217853.00",
-          "c": "+140.00%",
+          "v": "2200664.00",
+          "c": "+61.00%",
           "d": 1
         },
         {
@@ -78,38 +78,38 @@
       "items": [
         {
           "n": "道琼斯",
-          "v": "48973.79",
-          "c": "+-0.36%",
-          "d": -1
+          "v": "49451.45",
+          "c": "+0.93%",
+          "d": 1
         },
         {
           "n": "纳斯达克",
-          "v": "24420.18",
-          "c": "+4.65%",
+          "v": "24578.79",
+          "c": "+4.20%",
           "d": 1
         },
         {
           "n": "纳指100",
-          "v": "27406.29",
-          "c": "+5.49%",
+          "v": "27481.60",
+          "c": "+4.44%",
           "d": 1
         },
         {
           "n": "标普500",
-          "v": "7196.60",
-          "c": "+2.13%",
+          "v": "7245.82",
+          "c": "+2.54%",
           "d": 1
         },
         {
           "n": "费城半导体",
-          "v": "10180.03",
-          "c": "+15.75%",
+          "v": "9913.63",
+          "c": "+8.13%",
           "d": 1
         },
         {
           "n": "VIX",
-          "v": "20.38",
-          "c": "+-12.34%",
+          "v": "19.18",
+          "c": "+-22.06%",
           "d": -1
         }
       ]
@@ -119,20 +119,20 @@
       "items": [
         {
           "n": "5年美债收益率",
-          "v": "4.80",
-          "c": "+-1.50%",
+          "v": "4.82",
+          "c": "+-2.53%",
           "d": -1
         },
         {
           "n": "10年美债收益率",
-          "v": "4.97",
-          "c": "+-1.80%",
+          "v": "4.98",
+          "c": "+-2.59%",
           "d": -1
         },
         {
           "n": "美元指数",
-          "v": "105.94",
-          "c": "+0.02%",
+          "v": "106.36",
+          "c": "+0.42%",
           "d": 1
         }
       ]
@@ -142,15 +142,15 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "87.21",
-          "c": "+2.87%",
+          "v": "88.49",
+          "c": "+4.38%",
           "d": 1
         },
         {
           "n": "现货黄金",
-          "v": "3724.20",
-          "c": "+0.94%",
-          "d": 1
+          "v": "3651.10",
+          "c": "+-1.04%",
+          "d": -1
         }
       ]
     }
@@ -204,20 +204,48 @@
   "focus": [
     {
       "t": "A股主要宽基收盘表现（自动快照）",
-      "d": "上证363165.00(+43.00%)、深成1088967.00(+71.00%)、创业板238631.00(+84.00%)，数据来自公开市场接口。"
+      "d": "上证361974.00(+10.00%)、深成1072255.00(+-84.00%)、创业板233839.00(+-119.00%)，数据来自公开市场接口。"
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
-      "d": "纳指24420.18(+4.65%)、费城半导体10180.03(+15.75%)，数据来自 Yahoo Finance。"
+      "d": "纳指24578.79(+4.20%)、费城半导体9913.63(+8.13%)，数据来自 Yahoo Finance。"
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3724.20(+0.94%)、WTI原油80.37(+3.68%)。"
+      "d": "现货黄金3651.10(+-1.04%)、WTI原油81.34(+4.93%)。"
     }
   ],
   "items": [
     {
       "id": 1,
+      "imp": 2,
+      "c": "macro",
+      "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "d": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
+      "imp": 2,
+      "c": "macro",
+      "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "d": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 3,
       "imp": 2,
       "c": "intl",
       "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -230,7 +258,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 4,
       "imp": 2,
       "c": "macro",
       "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -244,7 +272,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 5,
       "imp": 2,
       "c": "intl",
       "t": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
@@ -257,37 +285,11 @@
       "src": "CNBC"
     },
     {
-      "id": 4,
+      "id": 6,
       "imp": 2,
       "c": "intl",
       "t": "Small businesses are betting against their own losses. Here’s how it could pay off",
       "d": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 5,
-      "imp": 2,
-      "c": "intl",
-      "t": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "d": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "intl",
-      "t": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "d": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "g": 0,
       "lv": "全球级",
       "s": [
@@ -312,7 +314,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3724.20(+0.94%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3651.10(+-1.04%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
@@ -323,7 +325,7 @@
       "t": "半导体与算力链（数据驱动）",
       "lv": "主线",
       "lvc": "lv-a",
-      "d": "费城半导体10180.03(+15.75%)，全球 AI 算力高景气延续，关注设备与存储链。",
+      "d": "费城半导体9913.63(+8.13%)，全球 AI 算力高景气延续，关注设备与存储链。",
       "tags": [
         "半导体",
         "算力"
