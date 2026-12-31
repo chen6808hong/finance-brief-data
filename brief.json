@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "updated": "2026-12-30 18:18(云端快照)",
-  "weekday": "星期三",
+  "date": "2026-12-31",
+  "updated": "2026-12-31 02:53(云端快照)",
+  "weekday": "星期四",
   "marketGroups": [
     {
       "name": "A股",
@@ -78,38 +78,38 @@
       "items": [
         {
           "n": "道琼斯",
-          "v": "50016.87",
-          "c": "+0.47%",
+          "v": "49962.51",
+          "c": "+0.36%",
           "d": 1
         },
         {
           "n": "纳斯达克",
-          "v": "24681.87",
-          "c": "+-0.26%",
+          "v": "24729.82",
+          "c": "+-0.07%",
           "d": -1
         },
         {
           "n": "纳指100",
-          "v": "27513.74",
-          "c": "+-0.05%",
-          "d": -1
+          "v": "27555.18",
+          "c": "+0.10%",
+          "d": 1
         },
         {
           "n": "标普500",
-          "v": "7328.41",
-          "c": "+0.14%",
+          "v": "7331.44",
+          "c": "+0.18%",
           "d": 1
         },
         {
           "n": "费城半导体",
-          "v": "9489.02",
-          "c": "+-1.80%",
+          "v": "9491.35",
+          "c": "+-1.77%",
           "d": -1
         },
         {
           "n": "VIX",
-          "v": "16.70",
-          "c": "+12.69%",
+          "v": "16.82",
+          "c": "+13.50%",
           "d": 1
         }
       ]
@@ -119,20 +119,20 @@
       "items": [
         {
           "n": "5年美债收益率",
-          "v": "4.88",
-          "c": "+-0.16%",
+          "v": "4.87",
+          "c": "+-0.02%",
           "d": -1
         },
         {
           "n": "10年美债收益率",
           "v": "5.06",
-          "c": "+-0.68%",
+          "c": "+-0.56%",
           "d": -1
         },
         {
           "n": "美元指数",
-          "v": "106.94",
-          "c": "+0.54%",
+          "v": "107.02",
+          "c": "+0.61%",
           "d": 1
         }
       ]
@@ -142,14 +142,14 @@
       "items": [
         {
           "n": "布伦特原油",
-          "v": "84.98",
-          "c": "+-6.25%",
+          "v": "86.50",
+          "c": "+-4.58%",
           "d": -1
         },
         {
           "n": "现货黄金",
-          "v": "3528.60",
-          "c": "+-2.49%",
+          "v": "3541.70",
+          "c": "+-2.13%",
           "d": -1
         }
       ]
@@ -208,16 +208,57 @@
     },
     {
       "t": "美股隔夜与全球风险偏好（自动快照）",
-      "d": "纳指24681.87(+-0.26%)、费城半导体9489.02(+-1.80%)，数据来自 Yahoo Finance。"
+      "d": "纳指24729.82(+-0.07%)、费城半导体9491.35(+-1.77%)，数据来自 Yahoo Finance。"
     },
     {
       "t": "商品与避险资产（自动快照）",
-      "d": "现货黄金3528.60(+-2.49%)、WTI原油76.98(+-5.30%)。"
+      "d": "现货黄金3541.70(+-2.13%)、WTI原油78.49(+-3.44%)。"
     }
   ],
   "items": [
     {
       "id": 1,
+      "imp": 2,
+      "c": "intl",
+      "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "d": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "全球"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 2,
+      "imp": 2,
+      "c": "macro",
+      "t": "Prediction market traders are split on rate outlook for 2027",
+      "d": "Prediction market traders are split on rate outlook for 2027",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 3,
+      "imp": 2,
+      "c": "macro",
+      "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "d": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "g": 0,
+      "lv": "全球级",
+      "s": [
+        "宏观",
+        "利率"
+      ],
+      "src": "CNBC"
+    },
+    {
+      "id": 4,
       "imp": 2,
       "c": "intl",
       "t": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -231,7 +272,7 @@
       "src": "CNBC"
     },
     {
-      "id": 2,
+      "id": 5,
       "imp": 2,
       "c": "commodity",
       "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -244,7 +285,7 @@
       "src": "CNBC"
     },
     {
-      "id": 3,
+      "id": 6,
       "imp": 2,
       "c": "macro",
       "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -254,45 +295,6 @@
       "s": [
         "宏观",
         "利率"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 4,
-      "imp": 2,
-      "c": "intl",
-      "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "d": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 5,
-      "imp": 2,
-      "c": "intl",
-      "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "d": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
-      ],
-      "src": "CNBC"
-    },
-    {
-      "id": 6,
-      "imp": 2,
-      "c": "intl",
-      "t": "Christmas tree indicator points to cautious consumer spending",
-      "d": "Christmas tree indicator points to cautious consumer spending",
-      "g": 0,
-      "lv": "全球级",
-      "s": [
-        "全球"
       ],
       "src": "CNBC"
     }
@@ -313,7 +315,7 @@
       "t": "黄金与避险资产（数据驱动）",
       "lv": "关注",
       "lvc": "lv-b",
-      "d": "现货黄金3528.60(+-2.49%)，地缘与利率预期支撑贵金属中期趋势。",
+      "d": "现货黄金3541.70(+-2.13%)，地缘与利率预期支撑贵金属中期趋势。",
       "tags": [
         "黄金",
         "避险"
@@ -324,7 +326,7 @@
       "t": "半导体与算力链（数据驱动）",
       "lv": "主线",
       "lvc": "lv-a",
-      "d": "费城半导体9489.02(+-1.80%)，全球 AI 算力高景气延续，关注设备与存储链。",
+      "d": "费城半导体9491.35(+-1.77%)，全球 AI 算力高景气延续，关注设备与存储链。",
       "tags": [
         "半导体",
         "算力"
